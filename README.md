@@ -1,4 +1,4 @@
-# TeleMed AI: Generative AI-Assisted Multimodal Telemedicine Platform
+# !HELATH PRISM : Generative AI-Assisted Multimodal Telemedicine Platform
 
 [![Tests](https://img.shields.io/badge/Tests-142%2F142%20Passing-success)](tests/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20Asynchronous-009688)](app/backend/)
